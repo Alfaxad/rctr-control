@@ -27,7 +27,7 @@ setup(
     maintainer='Team 11',
     maintainer_email='team11@example.com',
     description='RCTR Robot Teleoperation & Perception Package',
-    license='MIT',
+    license='LicenseRef-MITNC-1.0',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [

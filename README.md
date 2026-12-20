@@ -1,6 +1,6 @@
 # RCTR Robot Control System
 
-[![ROS 2](https://img.shields.io/badge/ROS2-Humble-blue?logo=ros\&logoColor=white)](https://docs.ros.org/en/humble/index.html) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![ROS 2](https://img.shields.io/badge/ROS2-Humble-blue?logo=ros\&logoColor=white)](https://docs.ros.org/en/humble/index.html) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 A modular robot‑control stack that combines an STM32 micro‑controller running Mbed OS, a ROS 2 control layer, and a YOLOv8‑based perception pipeline. Designed for low‑cost edge hardware and educational robotics projects.
 
@@ -126,4 +126,4 @@ Pull requests are welcome! Please run `pre‑commit run --all-files` before subm
 
 ## License
 
-This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
+The original robot control software and documentation by Alfaxad Eyembe are licensed under [MIT + No Claude (MITNC-1.0)](LICENSE). Third-party materials are governed by their respective license terms.
